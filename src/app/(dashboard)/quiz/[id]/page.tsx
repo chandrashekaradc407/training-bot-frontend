@@ -45,7 +45,7 @@ export default function QuizPage() {
 							</h2>
 						</div>
 
-						<QuestionRenderer question={question} />
+						{/* <QuestionRenderer question={question} /> */}
 					</div>
 				))}
 			</div>
